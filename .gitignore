@@ -6,3 +6,6 @@
 codex-meta/
 *.log
 demo/contact-sheet.png
+
+# local operator brief, not part of the public submission
+BRIEF.md
