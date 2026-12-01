@@ -19,7 +19,7 @@ Page 1 fields recorded in the supplied research; verify the live form and dates 
 - May we share details with selected partners?: Yes
 - You have read the Official Rules: Yes — Damien must personally review before selecting.
 - Accept conditions: Yes — Damien must personally review and accept before selecting.
-- Repository URL, if requested: [ADD PUBLIC REPO URL]
+- Repository URL, if requested: https://github.com/damien15-5/boundfolio
 
 ## Page 2 unknown fields
 

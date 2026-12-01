@@ -4,7 +4,7 @@
 
 Built Boundfolio for Stocks Maxxing: a personal index with user-set limits, an on-chain mandate, and visible gaps. The local demo shows a permitted rebalance and an overweight attempt the contract rejects. Synthetic assets; unaudited prototype. @buildonbase
 
-[Attach 60–90 second demo video] [Add repo/demo link when available]
+[Attach 60–90 second demo video] https://github.com/damien15-5/boundfolio [Add demo link when available]
 
 ## Optional build-in-public posts
 

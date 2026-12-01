@@ -48,4 +48,4 @@ Bitwise/Glider model portfolios are a useful baseline; Boundfolio's proposed dis
 
 ## Submission
 
-See [DEMO-SCRIPT.md](DEMO-SCRIPT.md), [FORM-DRAFT.md](FORM-DRAFT.md), [X-DRAFT.md](X-DRAFT.md) and [STATUS.md](STATUS.md). No post, submission, or public-chain deployment has been made. See the [mock-only Base Sepolia recipe](app/scripts/deploy-sepolia.md). MIT licensed.
+See [DEMO-SCRIPT.md](DEMO-SCRIPT.md), [FORM-DRAFT.md](FORM-DRAFT.md), [X-DRAFT.md](X-DRAFT.md) and [STATUS.md](STATUS.md). The public repository is https://github.com/damien15-5/boundfolio. No post, submission, or public-chain deployment has been made. See the [mock-only Base Sepolia recipe](app/scripts/deploy-sepolia.md). MIT licensed.
