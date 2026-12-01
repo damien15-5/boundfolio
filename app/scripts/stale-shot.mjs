@@ -1,0 +1,4 @@
+import { chromium } from '../web/node_modules/playwright/index.mjs';
+import { createPublicClient, http } from '../web/node_modules/viem/_esm/index.js';
+import { foundry } from '../web/node_modules/viem/_esm/chains/index.js';
+const rpc=createPublicClient({chain:foundry,transport:http('http://127.0.0.1:8545')});await rpc.request({method:'evm_increaseTime',params:[129601]});await rpc.request({method:'evm_mine',params:[]});const browser=await chromium.launch({executablePath:'/usr/bin/google-chrome',headless:true,args:['--no-sandbox']});const page=await browser.newPage({viewport:{width:1440,height:1000}});await page.goto('http://127.0.0.1:5173/',{waitUntil:'networkidle'});await page.getByText('My vault').click();await page.getByText('NAV is stale').waitFor();await page.screenshot({path:'demo/stale-nav.png',fullPage:true});console.log('Stale NAV warning captured after advancing local chain time.');await browser.close();

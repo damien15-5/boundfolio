@@ -1,0 +1,14 @@
+{
+  "chainId": 31337,
+  "admin": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+  "user": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+  "cash": "0xc6e7df5e7b4f2a278906862b61205850344d4e7d",
+  "assets": [
+    "0x59b670e9fa9d0a427751af201d676719a970857b",
+    "0x4ed7c70f96b99c776995fb64377f0d4ab3b0e1c1",
+    "0x322813fd9a801c5507c9de605d63cea4f2ce6c44"
+  ],
+  "oracle": "0xa85233c63b9ee964add6f2cffe00fd84eb32338f",
+  "exchange": "0xc5a5c42992decbae36851359345fe25997f5c42d",
+  "vault": "0x67d269191c92caf3cd7723f116c85e6e9bf55933"
+}
